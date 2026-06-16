@@ -1,0 +1,10 @@
+# Core
+numpy
+pandas
+
+# Web (optional)
+# flask
+# fastapi
+
+# Utils
+python-dotenv
